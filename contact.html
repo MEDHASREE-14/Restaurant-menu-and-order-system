@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Spice Garden</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="contactimage">
+
+    <header class="navbar">
+        <h2
+            style="color:#550478;font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;font-size: 30px;">
+            THE SPICE GARDEN</h2>
+        <nav>
+            <a style="font-size: 25px; color: rgb(5, 91, 133);" href="home.html">Home</a>
+            <a style="font-size: 25px; color: rgb(5, 91, 133);" href="about.html">About</a>
+            <a style="font-size: 25px; color: rgb(5, 91, 133);" href="contact.html">Contact</a>
+            <a style="font-size: 25px; color: rgb(5, 91, 133);" href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+
+        <p class="eyebrow">WE ARE HERE TO HELP</p>
+
+        <h1>Contact Us</h1>
+
+        <p class="muted" style="color:black;font-size: 20px;">
+            Have any questions or feedback? Get in touch with us.
+        </p>
+
+        <div class="contact-container">
+
+            <div class="contact-details">
+
+                <h2>Get In Touch</h2>
+
+                <p>📍 Address: Coimbatore, Tamil Nadu</p>
+
+                <p>📞 Phone: +91 98765 43210</p>
+
+                <p>✉️ Email: spicegarden@gmail.com</p>
+
+                <p>🕒 Working Hours: 10 AM - 10 PM</p>
+
+            </div>
+
+            <div class="contact-form">
+
+                <h2>Send Us a Message</h2>
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" placeholder="Enter subject">
+
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Write your message"></textarea>
+
+                <button class="primary-btn" onclick="sendMessage()">
+                    Send Message
+                </button>
+
+                <p id="contactMessage" class="message"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 The Spice Garden. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
