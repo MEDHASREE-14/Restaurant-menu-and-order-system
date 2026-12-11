@@ -165,7 +165,7 @@ label {
     text-align: center;
     padding: 65px 20px;
     background-color: #e0adcd;
-    background-image: url("/images/Screenshot 2026-12-10 180032.png");
+    background-image: url("images/Screenshot 2026-12-10 180032.png");
 }
 
 .hero h1 {
@@ -246,7 +246,7 @@ label {
     background-color: #E5D0D0;
     padding: 40px 7%;
     text-align: center;
-    background-image: url("/images/Screenshot\ 2026-12-11\ 114727.png");
+    background-image: url("images/Screenshot\ 2026-12-11\ 114727.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -409,7 +409,7 @@ footer p {
 
 
 .backgroundimage {
-    background-image: url("/images/Screenshot 2026-12-10 202535.png");
+    background-image: url("images/Screenshot 2026-12-10 202535.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -418,7 +418,7 @@ footer p {
 }
 
 .contactimage {
-    background-image: url("/images/Screenshot 2026-12-10 204113.png");
+    background-image: url("images/Screenshot 2026-12-10 204113.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
