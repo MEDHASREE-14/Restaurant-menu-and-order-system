@@ -10,7 +10,7 @@ function login() {
         loginMessage.innerHTML = "Login successful! Welcome to The Spice Garden.";
 
         loginMessage.innerHTML +=
-            '<br><br><a href="home.html">Click here to continue</a>';
+            '<br><br><a href="index.html">Click here to continue</a>';
 
     }
     else {
@@ -109,7 +109,7 @@ function showCategory(category) {
     let foods = document.getElementsByClassName("food-card");
 
     for (let i = 0; i < foods.length; i++) {
-        
+
         if (category === "all") {
 
             foods[i].style.display = "block";

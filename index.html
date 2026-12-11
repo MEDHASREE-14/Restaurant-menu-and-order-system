@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 
@@ -10,10 +9,11 @@
 
 <body>
     <header class="navbar">
-        <h2 style="color:#550478;font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;font-size: 30px;">
+        <h2
+            style="color:#550478;font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;font-size: 30px;">
             THE SPICE GARDEN</h2>
         <nav>
-            <a style="font-size: 25px; color: rgb(5, 91, 133);" href="home.html">Home</a>
+            <a style="font-size: 25px; color: rgb(5, 91, 133);" href="index.html">Home</a>
             <a style="font-size: 25px; color: rgb(5, 91, 133);" href="about.html">About</a>
             <a style="font-size: 25px; color: rgb(5, 91, 133);" href="contact.html">Contact</a>
             <a style="font-size: 25px; color: rgb(5, 91, 133);" href="login.html">Logout</a>
@@ -720,16 +720,16 @@
     </section>
 
     <section class="cart-section">
-        <h2>Your Order</h2>
+        <h2 style="font-family: Georgia, 'Times New Roman', Times, serif;"><strong>Your Order</strong></h2>
 
         <div id="cartItems">
             <p>Your cart is empty.</p>
         </div>
 
-        <h3>Total: ₹<span id="totalAmount">0</span></h3>
+        <h3><strong>Total: ₹</strong><span id="totalAmount">0</span></h3>
 
         <button class="primary-btn" onclick="placeOrder()">
-            Place Order
+           <strong>Place Order</strong> 
         </button>
 
         <p id="orderMessage" class="message"></p>
@@ -742,4 +742,5 @@
     <script src="js/script.js"></script>
 
 </body>
+
 </html>
